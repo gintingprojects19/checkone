@@ -1,0 +1,477 @@
+*{
+    margin: 0;
+}
+#login{
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    background-image: url(bgl.png);
+    background-size: cover;
+}
+#penting{
+    background-color: red;
+    color: white;
+    text-align: center;
+             font-family: "Delius", cursive;
+  font-weight: normal;
+  font-style: normal;
+  border-radius: 10px;
+  display: none;
+}
+#vid{
+    width: 60%;
+    display: none;
+
+    margin: auto;
+}
+#check-pilih{
+    width: 80%;
+    display: flex;
+    margin: auto;
+}
+#d-pilih{
+    width: 80%;
+    height: 30px;
+
+}
+#btn-proses{
+    width: 20%;
+    height: 30px;
+
+}
+#pilih-vid{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    text-align: center;
+    background-color: darkblue ;
+    color: white;
+   
+}
+#check-btn{
+    width: 80%;
+    margin-left: 20%;
+    height: 100%;
+    text-align: center;
+    background-color: darkblue;
+    color: white;
+    border-radius: 10px;
+}
+#vid-frame{
+    width: 100%;
+    height: 400px;
+    background-color: darkblue;
+    border-radius: 20px;
+    display: none;
+}
+#ket-vid-frame{
+    width: 60%;
+    height: 300px;
+            font-family: "Delius", cursive;
+  font-weight: normal;
+  font-style: normal;
+    margin: auto;
+    display: none;
+}
+#check-btn:hover{
+    cursor: pointer;
+    background-color:white;
+    color: black;
+    font-weight: bold;
+}
+#info-login{
+    width: 100%;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    
+    color: white;
+    text-align: center;
+          font-family: "Delius", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+#ket-pass{
+    width: 80%;
+    text-align: center;
+    margin: auto;
+          font-family: "Delius", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color: white;
+}
+#isi-pass{
+    width: 30%;
+    margin: auto;
+    height: 20px;
+    margin-left: 33.5%;
+    border-radius: 20px;
+    text-align: center;
+    background: rgb(255, 255, 255);
+}
+#pic-log{
+    width: 40%;
+    height: 25vh;
+   
+    margin: auto;
+}
+#lan{
+    padding-top: 3px;
+    padding-left: 3px;
+    padding-right: 4px;
+}
+#ljt{
+    display: flex;
+    border-radius: 8px;
+    margin-left: 38.8%;
+    margin-top: 3px;
+}
+#ljt:hover{
+    cursor: pointer;
+    background-color: rgb(181, 181, 244);
+    
+}
+#ls{
+    font-weight: bold;
+}
+#user{
+    width: 100%;
+    height: 100%;
+}
+#fill-login{
+    width: 30%;
+    height: 60vh;
+   
+    border-radius: 20px;
+    margin: auto;
+    padding-bottom: 15px;
+}
+.system{
+    text-align: center;
+  font-family: "Delius", cursive;
+  font-weight: 400;
+  font-style: normal;
+  color: white;
+}
+.settbl{
+    height: 15px;
+    width: 15px;
+    background-color: rgb(8, 8, 222);
+}
+#bar-menu{
+    width: 100%;
+    height: 65px;
+    background:linear-gradient(rgb(73, 34, 227),blue);
+    display: flex;
+    position: fixed;
+}
+.psub{
+    width: 100%;
+    margin-top: 10px;
+    border-radius: 10px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+}
+.psub:hover{
+    background-color: rgb(120, 227, 248);
+    cursor: pointer;
+}
+#subnilai{
+    width: 80%;
+    padding-bottom: 10px;
+    margin-left: 10%;
+    display: none;
+   
+}
+.gree{
+      font-family: "Delius", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+#set-time{
+    width: 100%;
+    height: 100%;
+}
+#menu{
+    width: 20%;
+    height: 100%;
+    margin-top: 10px;
+}
+
+#info{
+    width: 80%;
+    height: 100%;
+    
+}
+#clsmenu{
+    display: none;
+}
+#lms,#cr{
+    width: 80%;
+    margin-left: 6%;
+    color: white;
+      font-family: "Delius", cursive;
+  font-weight: bold;
+  font-style: normal;
+}
+.regulasi{
+    background-color:white;
+    width: 100%;
+    border-radius: 10px;
+    display: flex;
+    margin-top: 10px;
+      
+}
+.regulasi:hover{
+    cursor: pointer;
+    background-color: rgb(188, 220, 246);
+    color: black;
+}
+#cek-menu{
+    width: 60%;
+    margin-left: 20%;
+    margin-top: 100px;
+}
+.gbr-icon{
+    width: 20%;
+    height: 30px;
+    padding-top: 6px;
+   
+}
+.text-icon{
+    width: 80%;
+    height: 30px;
+    color: rgb(8, 7, 11);
+    padding-top: 10px;
+    text-align: left;
+}
+
+.btn1{
+   
+    background-color:rgb(112, 112, 244);
+    height: 50%;
+    margin-left: 20%;
+    border-radius: 8px;
+}
+.btn1:hover{
+    background-color: rgba(3, 6, 175, 0.939);
+    cursor: pointer;
+}
+#content{
+    width: 100%;
+    height: 90vh;
+    padding-top: 10vh;
+    display: flex;
+    
+}
+#left-menu{
+    height: 90vh;
+    width: 18%;
+    background:linear-gradient(rgb(73, 34, 227),blue);
+    display: none;
+    transition: 6s;
+    position: fixed;
+}
+#right-content{
+    height: 90vh;
+    width: 100%;  
+}
+#greeting{
+    margin-left: 20%;/* ubah ukuran dengan javascript saat menu click*/
+}
+#detail{
+    padding-right:10px;
+    width: 60%;
+    margin-left: 20%;/* ubah ukuran dengan javascript saat menu click*/
+    text-align: justify;
+    background-color:rgb(41, 7, 105);
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+#time{
+    width: 20%;
+    height: 50px;
+    background-color: aquamarine;
+    margin-left: 60%;
+}
+
+#hideshow{
+    width: 100%;
+    
+    
+}
+#dis{
+    margin-left: 8%;
+    text-decoration: underline;
+      font-family: "Delius", cursive;
+  font-weight: bold;
+  font-style: normal;
+  color: white;
+  background-color: blue;
+  width: 60%;
+  text-align: center;
+
+    
+}
+.d{
+    padding-left: 8px;
+    padding-bottom: 8px;
+      font-family: "Delius", cursive;
+  font-weight: 100;
+  font-style: normal;
+  color: white;
+}
+@media only screen and (max-width: 1433px){
+    #isi-pass{
+        width: 80%;
+
+        margin-left: 10%;
+    }
+}
+@media only screen and(max-width:1332px){
+        #greeting{
+        text-align: justify;
+        width: 60%;
+    }
+}
+@media only screen and (max-width: 1107px){
+    #left-menu{
+        margin-top: -0.1%;
+    }
+}
+@media only screen and (max-width: 1024px){
+    #left-menu{
+        margin-top: -0.001%;
+
+    }
+}
+@media only screen and (max-width:875px){
+    #greeting{
+        
+        width: 60%;
+    }
+}
+@media only screen and (max-width: 843px){
+    #left-menu{
+        width: 100%;
+    }
+    #lms{
+        font-size: 12.8pt;
+        padding-top: 6px;
+    }
+    #cr{
+        font-size: 8pt;
+        width: 100%;
+    }
+    #greeting{
+        margin-left: 10%;
+        width: 80%;
+    }
+    .gree{
+        font-size: 12pt;
+        font-weight: bold;
+    }
+    #wl{
+        font-size: 10pt;
+        font-weight: normal;
+    }
+    #detail{
+        margin-left: 10%;
+        width: 80%;
+    }
+    #left-menu{
+        margin-top: -8%;
+    }
+    #time{
+        margin-left: 40%;
+        width: 60%;
+    }
+    #menu{
+        width: 10%;
+    }
+    #info{
+        width: 90%;
+    }
+}
+@media only screen and (max-width: 838px){
+    #pic-log{
+        width: 70%;
+    }
+}
+@media only screen and (max-width: 788px){
+    #left-menu{
+        margin-top: -1%;
+    }
+}
+@media only screen and (max-width: 768px){
+    #left-menu{
+        margin-top: -5%;
+    }
+}
+@media only screen and (max-width: 540px){
+    #left-menu{
+        height: 95vh;
+    }
+}
+@media only screen and (max-width: 439px){
+    #ket-pass{
+        width: 100%;
+    }
+    #fill-login{
+        width: 80%;
+    }
+}
+@media only screen and (max-width: 430px){
+    #left-menu{
+        margin-top: -7.2%;
+    }
+}
+@media only screen and (max-width: 414px){
+    #left-menu{
+        margin-top: -5.6%;
+        height: 95vh;
+    }
+}
+@media only screen and (max-width: 412px){
+    #left-menu{
+        margin-top: -6.3%;
+        height: 95vh;
+    }
+    #vid{
+        width: 98%;
+    }
+    #ket-vid-frame{
+        width: 90%;
+    }
+    #ket-pass{
+        width: 90%;
+    }
+    #fill-login{
+
+        width: 90%;
+    }
+
+}
+@media only screen and (max-width: 390px){
+    #left-menu{
+        margin-top: -5.2%;
+    }
+    #lms{
+        font-size: 12pt;
+    }
+}
+
+@media only screen and (max-width: 375px){
+    #left-menu{
+        margin-top: -0.3%;
+    }
+}
+
+@media only screen and (max-width: 360px){
+    #left-menu{
+        height: 95vh;
+        margin-top: -2.2%;
+    }
+}
+
+
